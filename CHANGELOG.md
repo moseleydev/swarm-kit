@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-28
+
 ### Added
 - `SwarmResult` now reports total token `usage` and `cost` (#8).
 - Human-in-the-loop tool approval: `Agent(require_approval={"process_refund"})` and
@@ -74,6 +76,7 @@ All notable changes to this project are documented here. The format is based on
 ## [0.1.5] - 2026-03-26
 - Initial public releases (0.1.0 – 0.1.5).
 
-[Unreleased]: https://github.com/moseleydev/swarm-kit/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/moseleydev/swarm-kit/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/moseleydev/swarm-kit/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/moseleydev/swarm-kit/compare/v0.1.5...v0.2.0
 [0.1.5]: https://github.com/moseleydev/swarm-kit/releases/tag/v0.1.5
