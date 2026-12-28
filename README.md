@@ -60,6 +60,14 @@ print(result.final_output)  # e.g. "Your order ORD-123 has shipped."
 pip install swarm-agent-kit
 ```
 
+Swarm Kit is small, but [LiteLLM](https://docs.litellm.ai/), which gives it access to many model
+providers, is not: expect about 70 packages and a 95 MB download. If `pip` is slow,
+[uv](https://docs.astral.sh/uv/) is usually much faster:
+
+```bash
+uv pip install swarm-agent-kit
+```
+
 Put your API key in a `.env` file. It is loaded automatically:
 
 ```env
